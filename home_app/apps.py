@@ -1,5 +1,11 @@
+# from django.apps import AppConfig
+
+
+# class HomeAppConfig(AppConfig):
+#     name = 'home_app'
 from django.apps import AppConfig
 
 
 class HomeAppConfig(AppConfig):
-    name = 'home_app'
+    default_auto_field = "django.db.models.BigAutoField"
+    name = "home_app"
