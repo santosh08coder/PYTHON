@@ -11,6 +11,10 @@ https://docs.djangoproject.com/en/6.1/ref/settings/
 """
 
 from pathlib import Path
+<<<<<<< HEAD
+=======
+import os
+>>>>>>> 0b8e68709c04c25a875a1c91b36f54e029a9bd3a
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -20,7 +24,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
+<<<<<<< HEAD
 SECRET_KEY = 'django-insecure-s=r67726iig439gdx2z=r-gph$-k)4cinjsb$%@@)dpe17f+@n'
+=======
+SECRET_KEY = 'django-insecure-b!*m7*_4bra5-1j(f1%9ah)trqj_a*70gk*ys*e!&c+txl7$nb'
+>>>>>>> 0b8e68709c04c25a875a1c91b36f54e029a9bd3a
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -30,6 +38,19 @@ ALLOWED_HOSTS = []
 
 # Application definition
 
+<<<<<<< HEAD
+=======
+# INSTALLED_APPS = [
+#     'django.contrib.admin',
+#     'django.contrib.auth',
+#     'django.contrib.contenttypes',
+#     'django.contrib.sessions',
+#     'django.contrib.messages',
+#     'django.contrib.staticfiles',
+#     "home_app",
+    
+# ]
+>>>>>>> 0b8e68709c04c25a875a1c91b36f54e029a9bd3a
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -37,6 +58,11 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+<<<<<<< HEAD
+=======
+
+    'home_app',
+>>>>>>> 0b8e68709c04c25a875a1c91b36f54e029a9bd3a
 ]
 
 MIDDLEWARE = [
@@ -54,10 +80,23 @@ ROOT_URLCONF = 'csit_1.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
+<<<<<<< HEAD
         'DIRS': [],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
+=======
+
+        'DIRS': [
+            BASE_DIR / 'templates',
+        ],
+
+        'APP_DIRS': True,
+
+        'OPTIONS': {
+            'context_processors': [
+                'django.template.context_processors.debug',
+>>>>>>> 0b8e68709c04c25a875a1c91b36f54e029a9bd3a
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
@@ -65,6 +104,23 @@ TEMPLATES = [
         },
     },
 ]
+<<<<<<< HEAD
+=======
+# TEMPLATES = [
+#     {
+#         'BACKEND': 'django.template.backends.django.DjangoTemplates',
+#         'DIRS':  [BASE_DIR / "static" / "templates"],
+#         'APP_DIRS': True,
+#         'OPTIONS': {
+#             'context_processors': [
+#                 'django.template.context_processors.request',
+#                 'django.contrib.auth.context_processors.auth',
+#                 'django.contrib.messages.context_processors.messages',
+#             ],
+#         },
+#     },
+# ]
+>>>>>>> 0b8e68709c04c25a875a1c91b36f54e029a9bd3a
 
 WSGI_APPLICATION = 'csit_1.wsgi.application'
 
@@ -78,6 +134,7 @@ DATABASES = {
         'NAME': 'csit_1',
         'USER': 'root',
         'PASSWORD': '252207',
+<<<<<<< HEAD
         'HOST': 'localhost',   # Use '127.0.0.1' or a remote IP if needed
         'PORT': '3306',        # Default MySQL port
     }
@@ -90,6 +147,13 @@ DATABASES = {
 #     }
 # }
 
+=======
+        'HOST': 'localhost',
+        'PORT': '3306',
+    }
+}
+
+>>>>>>> 0b8e68709c04c25a875a1c91b36f54e029a9bd3a
 
 # Password validation
 # https://docs.djangoproject.com/en/6.1/ref/settings/#auth-password-validators
@@ -126,6 +190,12 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
 STATIC_URL = 'static/'
+<<<<<<< HEAD
+=======
+STATICFILES_DIRS = [
+    BASE_DIR / "static",
+]
+>>>>>>> 0b8e68709c04c25a875a1c91b36f54e029a9bd3a
 
 
 # Email
